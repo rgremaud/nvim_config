@@ -16,6 +16,7 @@ require("mason-lspconfig").setup({
     "html",
     "cssls",
     "lua_ls",
+    "clangd",
   },
 })
 
@@ -75,6 +76,11 @@ end
 ------------------------------------------------------------
 
 setup("eslint", {
+  on_attach = on_attach,
+  capabilities = capabilities,
+})
+
+setup("clangd", {
   on_attach = on_attach,
   capabilities = capabilities,
 })
