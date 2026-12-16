@@ -31,7 +31,7 @@ vim.opt.rtp:prepend(lazypath)
 require("lazy").setup("config.plugins")
 
 ------------------------------------------------------------
--- Your config modules
+-- Config modules
 ------------------------------------------------------------
 
 require("config.options")
