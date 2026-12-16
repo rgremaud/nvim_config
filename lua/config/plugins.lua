@@ -29,8 +29,9 @@ return {
   ------------------------------------------------------------
   {
     "nvim-treesitter/nvim-treesitter",
+    branch = "main",
+    lazy = false,
     build = ":TSUpdate",
-    event = { "BufReadPre", "BufNewFile" },
     config = function()
       require("config.treesitter")
     end,
@@ -73,6 +74,15 @@ return {
     end,
   },
 
+  ------------------------------------------------------------
+  -- Debugging 
+  ------------------------------------------------------------
+  { "mfussenegger/nvim-dap" },
+  {
+    "rcarriga/nvim-dap-ui",
+    dependencies = { "mfussenegger/nvim-dap", "nvim-neotest/nvim-nio" },
+  },
+  { "theHamsta/nvim-dap-virtual-text" },
   ------------------------------------------------------------
   -- Terminal
   ------------------------------------------------------------
